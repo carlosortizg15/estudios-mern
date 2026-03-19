@@ -1,0 +1,11 @@
+{
+  "name": "readerror",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lee un texto de error y sugiere causas comunes.",
+  "type": "commonjs",
+  "scripts": {
+    "read": "node ./read-error.js"
+  }
+}
+
